@@ -16,4 +16,4 @@ app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Aluno}/{action=Cadastrar}/{id?}");
 
-app.Run();
+app.Run("http://0.0.0.0:5000");
